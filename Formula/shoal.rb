@@ -1,28 +1,28 @@
 class Shoal < Formula
   desc "Local workspaces and resource allocation for coding agents"
   homepage "https://github.com/HN05/shoal"
-  # Release commit: 8e117b932fa9127752d22a6925fe1ea2835f1351
-  version "0.28.4"
+  # Release commit: 3d2ff4768a26e6a834589ec4807d23813e811371
+  version "0.28.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/HN05/shoal/releases/download/v0.28.4/shoal-v0.28.4-macos-arm64-app.tar.gz"
-      sha256 "27af2dee995500d022d6eea669caeaa3a3b7fa883c6f6b6ff9e1b08a1458e5a1"
+      url "https://github.com/HN05/shoal/releases/download/v0.28.5/shoal-v0.28.5-macos-arm64-app.tar.gz"
+      sha256 "e0a12b919e1a9968c8bc9326640653715a1f846d1326ad92b86a3ce9080740f4"
     end
     on_intel do
-      url "https://github.com/HN05/shoal/releases/download/v0.28.4/shoal-v0.28.4-macos-x86_64-app.tar.gz"
-      sha256 "86f42005af5f27a97bde3a329b4b45c8c8b7360eb6b0028c1fde9713ee53c3da"
+      url "https://github.com/HN05/shoal/releases/download/v0.28.5/shoal-v0.28.5-macos-x86_64-app.tar.gz"
+      sha256 "0158ce2d2da1603fb12c5cc149cc50daeca784871f192df13813791046950c31"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/HN05/shoal/releases/download/v0.28.4/shoal-v0.28.4-linux-arm64"
-      sha256 "ada7975a1632b10c38e9f0c94f1237e41b816ef999323dc65f1e53f6f9f7f3d5"
+      url "https://github.com/HN05/shoal/releases/download/v0.28.5/shoal-v0.28.5-linux-arm64"
+      sha256 "cf337232b80fbdfe09bf95ee390e6eacb3139d5dd1b20937fb076b9f222cefcd"
     end
     on_intel do
-      url "https://github.com/HN05/shoal/releases/download/v0.28.4/shoal-v0.28.4-linux-x86_64"
-      sha256 "511477994d22d0ff8dbaa64799d9b31cb75fad9c9c0ff66a6b5547e47b884a64"
+      url "https://github.com/HN05/shoal/releases/download/v0.28.5/shoal-v0.28.5-linux-x86_64"
+      sha256 "9a482dba34f943730b0643a82ea41683bf277915d6d4da9fbce737b365549294"
     end
   end
 
